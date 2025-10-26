@@ -10,7 +10,7 @@ public class Condicional {
         } else {
             System.out.println("Filme retro que vale a pena assistir!");
         }
-
+        // O == esta comparando; || significa ou; o "equals()"utilizado para comparar strings;
         if(incluidoNoPlano == true || tipoPlano.equals("Plus")){
             System.out.println("Filme liberado");
         }else{
